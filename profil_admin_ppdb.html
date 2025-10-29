@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Profile Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1173d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Public Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center text-gray-800 dark:text-gray-200">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center text-gray-900 dark:text-gray-50">Profil Admin</h2>
+<div class="flex size-12 shrink-0 items-center"></div>
+</div>
+<div class="flex flex-col flex-1 p-4 pt-2">
+<!-- Profile Header -->
+<div class="flex w-full flex-col gap-4 items-center mb-6">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-32 h-32" data-alt="Admin profile picture placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2KmVkUTS4R32VByfRzlp_ZWRTXieRyEvZeGnaE5LbY5vuUa4lDMTLQYM-msi9oxZSiz8L_BgKkEbJQg3lgmC9Nq4cBD_D1OBE6y93n7mUuO0EFxCTAUr_XCEdg0mr3VZsonP5cVI6-OzO-vQ_Mw1uyEnQPQeCC83G_Zq9vkC0tZRiY_vBQFYRWjjhgkK4L0q2jLY6mLMn3egEkHgc3gIP7zoFsJJg6X9rt47JE6EF4ZIp2binjFOKNvBoagxr5aZW2nfwVZN_Wmo");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-center text-gray-900 dark:text-gray-50">Nama Admin</p>
+<p class="text-base font-normal leading-normal text-center text-gray-500 dark:text-gray-400">admin.ppdb@smkn1ciomas.sch.id</p>
+</div>
+</div>
+<!-- List Items for Account Details -->
+<div class="flex flex-col gap-2 mb-6">
+<!-- Kode Unik -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark dark:border dark:border-gray-700 px-4 min-h-[72px] py-2 justify-between rounded-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 shrink-0 size-12 text-primary">
+<span class="material-symbols-outlined">key</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal line-clamp-1 text-gray-900 dark:text-gray-50">Kode Unik</p>
+<p class="text-sm font-normal leading-normal line-clamp-2 text-gray-500 dark:text-gray-400">A1B2-C3D4-E5F6</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center text-primary cursor-pointer">
+<span class="material-symbols-outlined">refresh</span>
+</div>
+</div>
+</div>
+<!-- Ganti Password -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark dark:border dark:border-gray-700 px-4 min-h-[72px] py-2 justify-between rounded-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 shrink-0 size-12 text-primary">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<p class="text-base font-medium leading-normal flex-1 truncate text-gray-900 dark:text-gray-50">Ganti Password</p>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">arrow_forward_ios</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Spacer to push logout to bottom -->
+<div class="flex-grow"></div>
+<!-- Logout Button -->
+<div class="mt-auto py-3">
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-transparent text-red-600 dark:text-red-500 gap-2 text-base font-bold leading-normal tracking-[0.015em] border-2 border-red-200 dark:border-red-500/50 hover:bg-red-50 dark:hover:bg-red-500/10 transition-colors">
+<div class="text-red-600 dark:text-red-500">
+<span class="material-symbols-outlined">logout</span>
+</div>
+<span class="truncate">Keluar dari Akun</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

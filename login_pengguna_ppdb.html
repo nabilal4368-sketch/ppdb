@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login - PPDB SMKN 1 Ciomas</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "text-light": "#0d141b",
+              "text-dark": "#f0f2f4",
+              "border-light": "#cfdbe7",
+              "border-dark": "#343f4b",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1a2530",
+            },
+            fontFamily: {
+              "display": ["Public Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center bg-background-light dark:bg-background-dark p-4 sm:p-6 lg:p-8">
+<div class="w-full max-w-md space-y-6">
+<!-- School Logo -->
+<div class="flex justify-center">
+<div class="flex h-20 w-20 items-center justify-center rounded-full bg-surface-light dark:bg-surface-dark shadow-sm">
+<img alt="Logo SMKN 1 Ciomas" class="h-12 w-12 object-contain" data-alt="Logo SMKN 1 Ciomas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnFhQ0lI0J3xHtLDT6lsQzMQRR7PevBFJHEqHvLG3g3DTGgDw8-t3f-V-5sLgcX3KQ03IvTG9n3IyRK_SBu3HKF2siI6ERMD6HIJofOH-zWieaWhFr3lWOGd2FdF0TGRamUpaRXEcvqYQ3J7j2_kpZzjo4K8oNP6XJ20tZnU0gozuTR_prfz0gBHWjSIn8I-kUbRgJHO4HgSKJxrbjx2l5jaPtWdp_bMPwzxPrw9k6Fh2YyvpXBNIccVrPUNjMta-6OtvHb3hICiA"/>
+</div>
+</div>
+<!-- Header Text -->
+<div class="text-center">
+<h1 class="text-text-light dark:text-text-dark text-3xl font-bold tracking-tight">Selamat Datang</h1>
+<p class="mt-2 text-text-light/80 dark:text-text-dark/80">Masuk untuk melanjutkan ke PPDB SMKN 1 Ciomas.</p>
+</div>
+<!-- Login Form -->
+<div class="space-y-4">
+<!-- Email Input -->
+<label class="flex flex-col">
+<p class="text-text-light dark:text-text-dark pb-2 text-sm font-medium">Email</p>
+<div class="relative flex w-full items-center">
+<span class="material-symbols-outlined absolute left-4 text-text-light/50 dark:text-text-dark/50 pointer-events-none">mail</span>
+<input class="form-input h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-border-light bg-surface-light p-3.5 pl-12 text-base font-normal leading-normal text-text-light placeholder:text-text-light/50 focus:border-primary focus:outline-0 focus:ring-2 focus:ring-primary/20 dark:border-border-dark dark:bg-surface-dark dark:text-text-dark dark:placeholder:text-text-dark/50 dark:focus:border-primary" placeholder="Masukkan email Anda" type="email" value=""/>
+</div>
+</label>
+<!-- Password Input -->
+<label class="flex flex-col">
+<div class="flex items-center justify-between pb-2">
+<p class="text-text-light dark:text-text-dark text-sm font-medium">Password</p>
+<a class="text-sm font-medium text-primary hover:underline focus:outline-none focus:ring-2 focus:ring-primary/50 rounded-sm" href="#">Lupa Password?</a>
+</div>
+<div class="relative flex w-full flex-1 items-stretch">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-text-light/50 dark:text-text-dark/50 pointer-events-none">lock</span>
+<input class="form-input h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-border-light bg-surface-light p-3.5 pl-12 pr-12 text-base font-normal leading-normal text-text-light placeholder:text-text-light/50 focus:border-primary focus:outline-0 focus:ring-2 focus:ring-primary/20 dark:border-border-dark dark:bg-surface-dark dark:text-text-dark dark:placeholder:text-text-dark/50 dark:focus:border-primary" placeholder="Masukkan password Anda" type="password" value=""/>
+<button aria-label="Toggle password visibility" class="absolute right-0 top-0 flex h-full w-12 items-center justify-center text-text-light/60 dark:text-text-dark/60">
+<span class="material-symbols-outlined text-2xl" data-icon="Eye">visibility_off</span>
+</button>
+</div>
+</label>
+</div>
+<!-- Primary Button -->
+<button class="flex h-14 w-full items-center justify-center rounded-lg bg-primary px-6 text-base font-medium text-white shadow-sm transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark">Masuk</button>
+<!-- Separator -->
+<div class="relative flex items-center py-2">
+<div class="flex-grow border-t border-border-light dark:border-border-dark"></div>
+<span class="mx-4 flex-shrink text-sm text-text-light/70 dark:text-text-dark/70">atau</span>
+<div class="flex-grow border-t border-border-light dark:border-border-dark"></div>
+</div>
+<!-- Social Login Buttons -->
+<div class="space-y-3">
+<button class="flex h-12 w-full items-center justify-center gap-3 rounded-lg border border-border-light bg-surface-light px-4 text-sm font-medium text-text-light shadow-sm transition-colors hover:bg-background-light/50 focus:outline-none focus:ring-2 focus:ring-primary/50 dark:border-border-dark dark:bg-surface-dark dark:text-text-dark dark:hover:bg-background-dark/50">
+<svg class="h-5 w-5" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.578 12.2619C22.578 11.4519 22.506 10.6619 22.374 9.89185H12V14.3419H18.198C17.91 15.9919 17.01 17.4019 15.636 18.3219V21.1019H19.584C21.576 19.2319 22.578 16.0119 22.578 12.2619Z" fill="#4285F4"></path><path d="M12 23.0018C15.246 23.0018 17.958 21.9118 19.584 20.1018L15.636 17.3218C14.52 18.0618 13.11 18.5218 12 18.5218C9.282 18.5218 6.942 16.7118 6.024 14.2818H2.016V17.1418C3.654 20.4418 7.5 23.0018 12 23.0018Z" fill="#34A853"></path><path d="M6.024 14.2819C5.814 13.6219 5.694 12.9119 5.694 12.2019C5.694 11.4919 5.814 10.7819 6.024 10.1219V7.26195H2.016C1.242 8.86195 0.75 10.6519 0.75 12.2019C0.75 13.7519 1.242 15.5419 2.016 17.1419L6.024 14.2819Z" fill="#FBBC05"></path><path d="M12 5.88184C13.722 5.88184 15.018 6.54184 15.57 7.07184L19.65 3.12184C17.952 1.54184 15.246 0.401855 12 0.401855C7.5 0.401855 3.654 2.96186 2.016 6.26186L6.024 9.12185C6.942 6.69185 9.282 5.88184 12 5.88184Z" fill="#EA4335"></path></svg>
+<span>Masuk dengan Google</span>
+</button>
+<button class="flex h-12 w-full items-center justify-center gap-3 rounded-lg border border-border-light bg-surface-light px-4 text-sm font-medium text-text-light shadow-sm transition-colors hover:bg-background-light/50 focus:outline-none focus:ring-2 focus:ring-primary/50 dark:border-border-dark dark:bg-surface-dark dark:text-text-dark dark:hover:bg-background-dark/50">
+<svg class="h-5 w-5" fill="#1877F2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path></svg>
+<span>Masuk dengan Facebook</span>
+</button>
+</div>
+<!-- Registration Link -->
+<p class="text-center text-sm text-text-light/80 dark:text-text-dark/80">
+                Belum punya akun? <a class="font-bold text-primary hover:underline focus:outline-none focus:ring-2 focus:ring-primary/50 rounded-sm" href="#">Daftar di sini</a>
+</p>
+</div>
+</div>
+</body></html>

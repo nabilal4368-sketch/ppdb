@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Manajemen Pendaftar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex h-16 items-center border-b border-slate-200/80 bg-background-light/80 px-4 backdrop-blur-sm dark:border-slate-800/80 dark:bg-background-dark/80">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-slate-900 dark:text-slate-50">Manajemen Pendaftar</h1>
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-2xl">refresh</span>
+</button>
+</header>
+<main class="flex-1 pb-8">
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex h-12 w-full flex-col">
+<div class="flex h-full w-full flex-1 items-stretch rounded-lg bg-slate-200/60 dark:bg-slate-800">
+<div class="flex items-center justify-center pl-4 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input h-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg border-none bg-transparent px-2 text-base font-normal text-slate-900 placeholder:text-slate-500 focus:outline-none focus:ring-0 dark:text-slate-100 dark:placeholder:text-slate-400" placeholder="Cari nama atau nomor" value=""/>
+</div>
+</label>
+</div>
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-slate-200/60 p-1 dark:bg-slate-800">
+<label class="flex h-full flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-md px-2 text-sm font-medium leading-normal text-slate-600 has-[:checked]:bg-white has-[:checked]:text-primary has-[:checked]:shadow-sm dark:text-slate-300 dark:has-[:checked]:bg-slate-700 dark:has-[:checked]:text-white">
+<span class="truncate">Belum Ditanggapi</span>
+<input checked="" class="invisible w-0" name="status-filter" type="radio" value="Belum Ditanggapi"/>
+</label>
+<label class="flex h-full flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-md px-2 text-sm font-medium leading-normal text-slate-600 has-[:checked]:bg-white has-[:checked]:text-primary has-[:checked]:shadow-sm dark:text-slate-300 dark:has-[:checked]:bg-slate-700 dark:has-[:checked]:text-white">
+<span class="truncate">Sudah Ditanggapi</span>
+<input class="invisible w-0" name="status-filter" type="radio" value="Sudah Ditanggapi"/>
+</label>
+</div>
+</div>
+<!-- Belum Ditanggapi Section -->
+<section class="mt-4">
+<h3 class="px-4 pb-2 pt-2 text-lg font-bold leading-tight tracking-tight text-slate-800 dark:text-slate-200">Belum Ditanggapi (3)</h3>
+<div class="flex flex-col gap-2 px-4">
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white p-3 shadow-sm transition-all hover:bg-slate-50 active:scale-[0.98] dark:bg-slate-800 dark:hover:bg-slate-700/50">
+<img class="h-12 w-12 shrink-0 rounded-full object-cover" data-alt="Foto profil seorang wanita profesional tersenyum" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXE1DwSF97ePIKC5SayHi02OoMa4y3fbrzyKh59ZL0Vjpm0ww_plGXLXy0gr5eeiuCeYuy3SszWzguPNxc6Zx2eKusf-PAcNmvgEkJFGzQzyUH0w_apXvVh7DfhRTJ5vBKGJkPE3Hm_fYEErHuiJKNHhHC7pPKWSK1rjJD64KTckMM7CspbkAWeN2uKHyEklBtfPh1ZX9vbMlTE6CNa_e386WDnfHoOUMu_wnP7pjsW6efNPVCWZGs7M8FwD3waM8b4BC3AhQ6XY0"/>
+<div class="flex-1">
+<p class="text-base font-medium text-slate-900 dark:text-slate-50">Siti Aminah</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">PPLG</p>
+</div>
+<div class="flex size-7 shrink-0 items-center justify-center text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white p-3 shadow-sm transition-all hover:bg-slate-50 active:scale-[0.98] dark:bg-slate-800 dark:hover:bg-slate-700/50">
+<img class="h-12 w-12 shrink-0 rounded-full object-cover" data-alt="Foto profil seorang pria profesional dengan latar belakang kantor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOSpAVntdlWneNxIlSw6eRpTtdW_-gFxHuf_0st251d7DR_abQ_Hq9FNtdgGviq1vmwBgk0i4RY5Qm1E1wnP-QkvtqOHO3InhIw88UC71I_C1zUlVmw8A7NoZLUlBPvQc2Aa4QquvcF6cs8Bpdi0kGSL-mVrwu0hnBVK1sP2EzIEGeowUn_Pvtw_O9Mfh0uIqDmijD9phxsD8fBm-vLSFgkHO-5eBRUx_tbsVOgj0fEqfEi5tRm5fZwSjgmfQ51Mjo5tKGSjOtxRo"/>
+<div class="flex-1">
+<p class="text-base font-medium text-slate-900 dark:text-slate-50">Budi Santoso</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">TPFL</p>
+</div>
+<div class="flex size-7 shrink-0 items-center justify-center text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white p-3 shadow-sm transition-all hover:bg-slate-50 active:scale-[0.98] dark:bg-slate-800 dark:hover:bg-slate-700/50">
+<img class="h-12 w-12 shrink-0 rounded-full object-cover" data-alt="Foto profil seorang pria berjanggut tersenyum" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6fSzlJRxJpWXpF7BwuYumOa5aJC9mpbJnBkrNHt0arezvm7n1sOTPOk-K2D0kuWX3Js5CUCA8rdghFrTKb9jP1PzvXA7XH7QgZpqMH9eGVCUZau8syoDNOm2yMsFXRcgPyen5_P9sa7BdJUMdp8P9wX-p72yfuw7BrBJRDpsRFkAF-QTcPBmoVkhB-YHYcR1-SZb_vRMqhzRv59F_smHGip8lQiSI532LJBxxgSg7RlXOVVUcfBR97iQDd3dmhiIla6qGrazoSmg"/>
+<div class="flex-1">
+<p class="text-base font-medium text-slate-900 dark:text-slate-50">Joko Prasetyo</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">TO</p>
+</div>
+<div class="flex size-7 shrink-0 items-center justify-center text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Sudah Ditanggapi Section -->
+<section class="mt-6">
+<h3 class="px-4 pb-2 pt-2 text-lg font-bold leading-tight tracking-tight text-slate-800 dark:text-slate-200">Sudah Ditanggapi (5)</h3>
+<div class="flex flex-col gap-2 px-4">
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white p-3 shadow-sm transition-all hover:bg-slate-50 active:scale-[0.98] dark:bg-slate-800 dark:hover:bg-slate-700/50">
+<img class="h-12 w-12 shrink-0 rounded-full object-cover" data-alt="Foto profil seorang wanita muda dengan rambut bergelombang" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTdA3wpSulvctmcjdbwqnhtZa09KGI_Zx_cM3raW5yFsyXflGLLJCSFXkhAwHmKAl2l7DHHmtR5ktIe4W4Seszt7z1Tu-34pgZDKfVJDMxPQaKVskBCBxxiGQiWxOngEJ6kNfjj7U_jnH7iD9aCJcnU2YD0kqYvsBo3w2L5LrR4Z2ZCKEbHpSFObx9fiAqrVI9A_inSLCSgwLiCP6xRxW9FEOBoyh_rjRKieb4zZqyR_FM3Mwv9xnfItUaO-LUR8UM6oUdw5PL_UA"/>
+<div class="flex-1">
+<p class="text-base font-medium text-slate-900 dark:text-slate-50">Rina Wulandari</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">PPLG</p>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="h-2 w-2 rounded-full bg-green-500"></div>
+<span class="text-sm font-medium text-green-600 dark:text-green-400">Diterima</span>
+</div>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white p-3 shadow-sm transition-all hover:bg-slate-50 active:scale-[0.98] dark:bg-slate-800 dark:hover:bg-slate-700/50">
+<img class="h-12 w-12 shrink-0 rounded-full object-cover" data-alt="Foto profil seorang wanita dengan rambut merah tersenyum" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQQYDO9TFSJqSA5Gnq6UaUWRhDc3-EED9TEiiGlmuZOMfuk9xBeMzKGE1OOLvyCCRKSaxJqHmnMvKJiOn4RdLDs1stmkZG6xUYYzltXYF53Ez_iQYPPgwU_DQku7AVWh-UTLd5eMXLBjIaKRUgetg3p2522cCOPOORz591SG9I1VEOJTEm7uFKmmu8n0Ato8-DSpF108jemu-u4XA_-6giW7zLagfcg-Y5ZIAnxQrkklE4gbS3NiAUEoKVyJiafR3Cuniu2RsOHMs"/>
+<div class="flex-1">
+<p class="text-base font-medium text-slate-900 dark:text-slate-50">Dewi Lestari</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Animasi</p>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="h-2 w-2 rounded-full bg-red-500"></div>
+<span class="text-sm font-medium text-red-600 dark:text-red-400">Ditolak</span>
+</div>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white p-3 shadow-sm transition-all hover:bg-slate-50 active:scale-[0.98] dark:bg-slate-800 dark:hover:bg-slate-700/50">
+<img class="h-12 w-12 shrink-0 rounded-full object-cover" data-alt="Foto profil seorang wanita asia dengan rambut pendek" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAohm8WoljsS1NG9_40nGcM518YNBMKgXs4nKq-L9u-7bFT9L_shGbHB3jzrfEnw3pqEtbV-TB3hGvolXj_SvYmyXPhggmKX3eIuRmy5073C46tDK2Jmo-t2PwJ-k_k9zh7YDjumXbgHYAIWEn1UsaTJRcS7JbJf5PSjYT1cIPxg0miJWEei-BHoWsAZuTu-M3apLs0b1Z4J2rMYYL6oBq7sIkCrV32swcnnlCVBV63gOR9yMm4d6MW95kEm9XKV802TOyPIfUSDXU"/>
+<div class="flex-1">
+<p class="text-base font-medium text-slate-900 dark:text-slate-50">Anisa Putri</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Broadcasting</p>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="h-2 w-2 rounded-full bg-green-500"></div>
+<span class="text-sm font-medium text-green-600 dark:text-green-400">Diterima</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body></html>
